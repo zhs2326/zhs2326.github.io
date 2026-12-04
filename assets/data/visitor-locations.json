@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T03:02:48Z",
+  "updated": "2026-12-04T03:03:29Z",
   "regions": [
     {
       "code": "JP",
@@ -9,12 +9,12 @@
     {
       "code": "US",
       "name": "United States",
-      "count": 112
+      "count": 119
     },
     {
       "code": "SG",
       "name": "Singapore",
-      "count": 63
+      "count": 69
     },
     {
       "code": "HK",
